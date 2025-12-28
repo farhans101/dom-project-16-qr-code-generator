@@ -1,0 +1,46 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 50px;
+    background-color: black;
+}
+
+.container {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+#qrTextInput {
+    width: 80%;
+    background-color: #fff;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+
+.btn {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.btn:hover {
+    background-color: #016bdd;
+}
+
+#qrResult {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+#qrImage {
+    max-width: 300px;
+    display: none;
+}
